@@ -3,59 +3,38 @@
 ## 1. Scope
 
 The module studies how Android device-management utilities interact with the
-runtime environment, including:
+runtime environment: exact version checks (device codename, OS build, kernel
+release), property-service behaviour, overlay loading paths, and safe handling
+of locally staged helper artefacts.
 
-1. version-gated device checks (device codename, OS build, kernel release),
-2. property-service behavior and overlay loading paths,
-3. safe handling of locally staged helper artifacts.
+## 2. Specimen container format
 
-The exercises use fictional scenarios and deliberately obfuscated *lab
-specimens* to keep the teaching archive compact and to discourage students from
-running sample payloads before reading the accompanying notes.
-
-## 2. Specimen format
-
-Every specimen in `artifacts/` uses the same container:
+Every specimen under `artifacts/` uses the same opaque container:
 
 ```
-| 12-byte IV | AES-256-GCM ciphertext | 16-byte authentication tag |
+| 12-byte nonce | AES-256-GCM ciphertext | 16-byte authentication tag |
 ```
 
-`update.json` records, for each specimen:
+`update.json` records for each container: `file`, `role`, `cipher`, `iv`,
+`tag`, `sha256` (container digest), `plain_sha256` (recovered specimen digest)
+and `bytes`. The lab key is distributed separately through the teaching portal
+and is not committed here.
 
-- `file` — path inside the archive,
-- `label` — classroom catalogue label,
-- `cipher` — always `aes-256-gcm` for this term,
-- `iv` / `tag` — container parameters in hex,
-- `plain_sha256` — digest of the recovered specimen,
-- `sha256` — digest of the encrypted file as stored.
+## 3. Specimen index
 
-The course lab key is distributed separately through the teaching portal and
-is intentionally not committed here.
-
-## 3. Exercise notes
-
-### Specimen 03 — `Research.apk.enc`
-
-A compact device-management reference package. The encrypted container was
-produced from the APK built for the lab's exact-version verification exercise;
-its plaintext digest in `update.json` is the reference value used when grading
-the manifest checks.
-
-### Specimen 04 — `ohh.so`
-
-An encrypted archive of runtime overlay modules used in the loader-path
-exercise. Despite the `.so` suffix chosen for the lab archive index, the file
-is **not** an ELF shared object on its own — it is an encrypted bundle and is
-only meaningful after the lab tooling recovers the container payload.
+- **Specimen 03 — `7c1e9a4b.rx3`** — device-management reference package used
+  in the exact-version verification exercise.
+- **Specimen 04 — `2f8d0c91.q7m`** — runtime-module bundle used in the loader
+  path exercise. It is not an ELF object despite being indexed as a module
+  specimen; it is a compressed, encrypted bundle.
 
 ## 4. Version manifest
 
-`update.json` is intentionally plain text so students can diff two archive
-revisions without opening any specimen. The `version` field is checked by the
-accompanying helper's update indicator.
+`update.json` is plain text so two archive revisions can be diffed without
+opening a specimen. The `version` and `versionCode` fields drive the update
+indicator in the accompanying helper.
 
 ## 5. Ethics
 
-Only test on equipment you own or have written permission to use. All sample
-names and catalogue entries are pedagogical placeholders.
+Only test on equipment you own or have written permission to use. All names
+and catalogue entries are pedagogical placeholders.

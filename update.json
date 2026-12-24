@@ -1,29 +1,28 @@
 {
-  "name": "mobile-runtime-research",
-  "project": "Runtime Instrumentation & Hardening Lab",
-  "version": "4.2",
-  "versionCode": 16,
+  "archive": "mobile-runtime-research",
+  "version": "4.3",
+  "versionCode": 17,
   "released": "2026-12-24",
-  "artifacts": {
-    "specimen_03": {
-      "file": "artifacts/Research.apk.enc",
-      "label": "Research.apk",
+  "specimens": {
+    "s03": {
+      "role": "app",
+      "file": "artifacts/7c1e9a4b.rx3",
       "cipher": "aes-256-gcm",
-      "iv": "5f42fa6a73435b8e3a7844f3",
-      "tag": "7adb23b690d4347947f186ccc7518fbc",
-      "plain_sha256": "2df072eca5d82a1cd3621b1dad34bf96ac777d2cbaa7423ec1803f2b17cfb56a",
-      "sha256": "b6260528cba3a546348945907ebe2b2e1e295bcfc42221b3d1e61fcc14455b83",
-      "bytes": 3130689
+      "iv": "a17672e731cb2cae341598fe",
+      "tag": "5e9cead9a8338ba82280b86044d6edf3",
+      "sha256": "cb188519db7b5fa3faf3bc51174d08b42a1a9f375c655a3c26238325e36692ff",
+      "plain_sha256": "146afcb6f2d29ebf792013114928170d12b5ff4a579443fab18266ebf741002d",
+      "bytes": 3134793
     },
-    "specimen_04": {
-      "file": "artifacts/ohh.so",
-      "label": "ohh.so",
+    "s04": {
+      "role": "module",
+      "file": "artifacts/2f8d0c91.q7m",
       "cipher": "aes-256-gcm",
-      "iv": "fcc4ef3175567008adc8e15f",
-      "tag": "bea627afbd56423a17f08a5206b735d1",
-      "plain_sha256": "b2f34e10b5992b354b55d5a7bc653411f29fb685f13ed2adb314e6654e39be0d",
-      "sha256": "3b6d1f99cc24c15ec857330348dd178d02474032f0ca1817390429b4cc26acc3",
-      "bytes": 684425
+      "iv": "9fd38bfa687fbb374d2fa211",
+      "tag": "d5ec5f9e92b9fc72f3cf35572223c9da",
+      "sha256": "9a55bb53b7ee85aa6decd8010114db4c79f17402adbc5ac7e57dc2a64ffad82b",
+      "plain_sha256": "86677102c80a2ecbee043f511573ba680d60f1b7cdd208177d6e9ae9e9814ec5",
+      "bytes": 684433
     }
   }
 }
