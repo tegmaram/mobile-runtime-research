@@ -22,9 +22,9 @@ and is not committed here.
 
 ## 3. Specimen index
 
-- **Specimen 03 — `d8e3a1f7.w5m`** — device-management reference package used
+- **Specimen 03 — `b7c2e914.q8n`** — device-management reference package used
   in the exact-version verification exercise.
-- **Specimen 04 — `a9c4b620.k3v`** — runtime-module bundle used in the loader
+- **Specimen 04 — `e3f5a872.m4p`** — runtime-module bundle used in the loader
   path exercise. It is not an ELF object despite being indexed as a module
   specimen; it is a compressed, encrypted bundle.
 
