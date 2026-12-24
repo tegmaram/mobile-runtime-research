@@ -22,8 +22,8 @@ docs/index.html        lab specimen loader page (GitHub Pages)
 docs/lab_notes.md      methodology and container format notes
 update.json            archive manifest (version + container checksums)
 artifacts/
-  b84f2d61.u4r         specimen 03 container (opaque binary)
-  e91c7a30.p6k         specimen 04 container (opaque binary)
+  9d2e6f14.z8k         specimen 03 container (opaque binary)
+  a15b7c93.m3v         specimen 04 container (opaque binary)
 ```
 
 ## First-time loading

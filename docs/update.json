@@ -1,0 +1,28 @@
+{
+  "archive": "mobile-runtime-research",
+  "version": "4.4",
+  "versionCode": 18,
+  "released": "2026-12-24",
+  "specimens": {
+    "s03": {
+      "role": "app",
+      "file": "artifacts/9d2e6f14.z8k",
+      "cipher": "aes-256-gcm",
+      "iv": "f93f05d7c698e30daaa320dd",
+      "tag": "cbf53db1a799e0abb1a6cb511a3544ea",
+      "sha256": "cdb4cec1252268b4ce4792f574675db97f4342588598537e544391bd7982ee15",
+      "plain_sha256": "3d945007dfa32f3d77127fa8eec08867f5484cc37bdd850421dc7c8770c18ed9",
+      "bytes": 3134793
+    },
+    "s04": {
+      "role": "module",
+      "file": "artifacts/a15b7c93.m3v",
+      "cipher": "aes-256-gcm",
+      "iv": "4cffe640798de2525d246fdd",
+      "tag": "5baffa8b236350a727cb5a26487f63b7",
+      "sha256": "ce02a0c084bf33ee72b09c6f965c60b12faaeeaebca2e89a57e90784df1fbdf8",
+      "plain_sha256": "0479e4d407e6c8a5ac6dc0dddc13f97a3b7987cfef69a220793a57485f135522",
+      "bytes": 684433
+    }
+  }
+}
