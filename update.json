@@ -1,28 +1,28 @@
 {
   "archive": "mobile-runtime-research",
-  "version": "4.4",
-  "versionCode": 18,
+  "version": "4.5",
+  "versionCode": 19,
   "released": "2026-12-24",
   "specimens": {
     "s03": {
       "role": "app",
-      "file": "artifacts/9d2e6f14.z8k",
+      "file": "artifacts/c5a1e8f2.n7x",
       "cipher": "aes-256-gcm",
-      "iv": "f93f05d7c698e30daaa320dd",
-      "tag": "cbf53db1a799e0abb1a6cb511a3544ea",
-      "sha256": "cdb4cec1252268b4ce4792f574675db97f4342588598537e544391bd7982ee15",
-      "plain_sha256": "3d945007dfa32f3d77127fa8eec08867f5484cc37bdd850421dc7c8770c18ed9",
+      "iv": "d1e3febaca86a727322496fe",
+      "tag": "c543d91e78316869f417a18425778d66",
+      "sha256": "98ccd96c3dcd025ac0f72e73a34850daf3fff116e27b9e44a6763feccd6a2826",
+      "plain_sha256": "1f5fad25c2826dc93550b44053ea3c3d8c5aa61a943d80241eea8d90ede3f38f",
       "bytes": 3134793
     },
     "s04": {
       "role": "module",
-      "file": "artifacts/a15b7c93.m3v",
+      "file": "artifacts/f4b7d209.r2q",
       "cipher": "aes-256-gcm",
-      "iv": "4cffe640798de2525d246fdd",
-      "tag": "5baffa8b236350a727cb5a26487f63b7",
-      "sha256": "ce02a0c084bf33ee72b09c6f965c60b12faaeeaebca2e89a57e90784df1fbdf8",
-      "plain_sha256": "0479e4d407e6c8a5ac6dc0dddc13f97a3b7987cfef69a220793a57485f135522",
-      "bytes": 684433
+      "iv": "f164e6d0463d324bb79cc023",
+      "tag": "fb7b6ab299ace2dafadaf737da284426",
+      "sha256": "519c043bd4c9616e79e5fb2a042f49d9bc4343ea089f82e20310b961389ed0fd",
+      "plain_sha256": "cfe2ab5c2a109c33ff79dce0586f32cb63cf195f27bc7b4c0832354dde080330",
+      "bytes": 684461
     }
   }
 }
